@@ -19,9 +19,7 @@ A newspaper front page summing up Friday 4 December 2026: the date in large type
 
 ## How it is built
 
-`draw.py` draws `entry.png` (1024x1024) with Pillow and also writes it as
-base64 text in `entry.png.b64`. `main.py` (standard library only) decodes
-that back to `/output/entry.png`. To reproduce locally:
+`draw.py` draws `entry.png` (1024x1024) with Pillow. `main.py` (standard library only) copies it to `/output/entry.png`. To reproduce locally:
 
 ```sh
 python3 draw.py
